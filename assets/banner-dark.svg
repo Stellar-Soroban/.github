@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Stellar/Soroban — on-chain applications, built in the open">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0A14"/>
+      <stop offset="0.55" stop-color="#12101D"/>
+      <stop offset="1" stop-color="#191325"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9B4DFF" stop-opacity="0.30"/>
+      <stop offset="0.6" stop-color="#9B4DFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#9B4DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9B4DFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+
+  <g>
+    <ellipse cx="1050" cy="40" rx="440" ry="290" fill="url(#glow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 34 -14; 0 0" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="170" cy="320" rx="400" ry="210" fill="url(#glow2)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -26 12; 0 0" dur="22s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <rect x="0" y="0" width="1280" height="1" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="0" y="339" width="1280" height="1" fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <text x="640" y="108" text-anchor="middle" fill="#B98CFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="7">STELLAR · SOROBAN · OPEN SOURCE</text>
+
+  <text x="640" y="196" text-anchor="middle" fill="#F5F2FF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-1.5">Stellar·Soroban</text>
+  <rect x="588" y="218" width="104" height="4" rx="2" fill="url(#accent)"/>
+  <text x="640" y="262" text-anchor="middle" fill="#A9A2C7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">On-chain applications, built in the open</text>
+</svg>
