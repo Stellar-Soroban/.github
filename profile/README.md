@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Stellar/Soroban" src="https://raw.githubusercontent.com/Stellar-Soroban/.github/main/assets/logo.svg" width="112" height="112">
+</p>
+
 <h1 align="center">Stellar/Soroban</h1>
 
 <p align="center">
